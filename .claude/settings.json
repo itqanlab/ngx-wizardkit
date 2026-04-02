@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FILE_PATH=$(echo \"$TOOL_INPUT\" | jq -r '.file_path // .file // empty' 2>/dev/null); if [ -n \"$FILE_PATH\" ] && [ -f \"$FILE_PATH\" ] && echo \"$FILE_PATH\" | grep -qE '\\.(ts|js|json|html|scss|css|md)$'; then npx prettier --write \"$FILE_PATH\" 2>/dev/null || true; fi"
+          }
+        ]
+      }
+    ]
+  }
+}

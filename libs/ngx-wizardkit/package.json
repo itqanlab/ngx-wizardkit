@@ -1,0 +1,31 @@
+{
+  "name": "ngx-wizardkit",
+  "version": "0.0.1",
+  "description": "A fully dynamic, signal-based Angular wizard/stepper component. Headless-first, accessible, and framework-agnostic styling.",
+  "keywords": [
+    "angular",
+    "wizard",
+    "stepper",
+    "signals",
+    "standalone",
+    "headless",
+    "dynamic",
+    "forms",
+    "multi-step"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/itqanlab/ngx-wizardkit.git",
+    "directory": "libs/ngx-wizardkit"
+  },
+  "bugs": {
+    "url": "https://github.com/itqanlab/ngx-wizardkit/issues"
+  },
+  "homepage": "https://github.com/itqanlab/ngx-wizardkit#readme",
+  "peerDependencies": {
+    "@angular/common": ">=17.0.0",
+    "@angular/core": ">=17.0.0"
+  },
+  "sideEffects": false
+}
